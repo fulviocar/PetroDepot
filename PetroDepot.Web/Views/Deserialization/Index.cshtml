@@ -1,0 +1,37 @@
+﻿@model PetroDepot.Web.Models.DeserializationViewModel
+
+<h2>Transport Document Import</h2>
+
+<p>
+    Import a transport document received from an external
+    logistics provider.
+</p>
+
+<form asp-action="Import" method="post">
+    @Html.AntiForgeryToken()
+
+    <div class="mb-3">
+        <label asp-for="Json" class="form-label">JSON document</label>
+        <textarea asp-for="Json"
+                  class="form-control"
+                  rows="12"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Import document
+    </button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Result))
+{
+    <div class="alert alert-success mt-3">
+        @Model.Result
+    </div>
+}
+
+@if (!string.IsNullOrEmpty(Model.Error))
+{
+    <div class="alert alert-danger mt-3">
+        @Model.Error
+    </div>
+}

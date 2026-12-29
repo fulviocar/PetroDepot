@@ -1,0 +1,51 @@
+﻿@model PetroDepot.Web.Models.DeviceDiagnosticViewModel
+
+@{
+    ViewData["Title"] = "Field Device Diagnostics";
+}
+
+<h1>Field Device Diagnostics</h1>
+
+<section class="panel">
+
+    <h2>Connectivity diagnostics</h2>
+
+    <p>
+        Enter the IP address or diagnostic identifier
+        of a field device.
+    </p>
+
+    <form asp-controller="DeviceDiagnostics"
+          asp-action="Check"
+          method="post">
+
+        @Html.AntiForgeryToken()
+
+        <label for="IpAddress">Device address</label>
+
+        <input id="IpAddress"
+               name="IpAddress"
+               value="@Model.IpAddress"
+               placeholder="192.168.1.100" />
+
+        <button type="submit">
+            Run Diagnostic
+        </button>
+
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.Error))
+    {
+        <div class="result failure">
+            @Model.Error
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(Model.Result))
+    {
+        <h3>Diagnostic output</h3>
+
+        <pre>@Model.Result</pre>
+    }
+
+</section>

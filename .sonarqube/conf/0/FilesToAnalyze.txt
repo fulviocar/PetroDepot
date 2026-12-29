@@ -1,0 +1,13 @@
+﻿C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Models\DemoUser.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Models\LoginRequest.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Program.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Security\DemoAuthenticationHandler.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Security\DemoUserStore.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Security\JwtTokenService.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\obj\Debug\net10.0\PetroDepot.Api.GlobalUsings.g.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\obj\Debug\net10.0\PetroDepot.Api.AssemblyInfo.cs
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\appsettings.Development.json
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\appsettings.json
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\petrodepot.db
+C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Api\Properties\launchSettings.json

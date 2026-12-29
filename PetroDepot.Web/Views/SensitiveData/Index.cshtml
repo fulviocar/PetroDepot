@@ -1,0 +1,29 @@
+﻿<h2>Sensitive Data Exposure</h2>
+
+<p>Test the following vulnerable endpoints:</p>
+
+<ul>
+    <li>
+        <a asp-action="ExposeCredentials">
+            Expose hardcoded credentials
+        </a>
+    </li>
+
+    <li>
+        <a asp-action="ExposeConnectionString">
+            Expose database connection string
+        </a>
+    </li>
+
+    <li>
+        <a asp-action="ExposeAllSettings">
+            Expose application settings
+        </a>
+    </li>
+
+    <li>
+        <a asp-action="ExposeDriverData">
+            Expose driver personal information
+        </a>
+    </li>
+</ul>

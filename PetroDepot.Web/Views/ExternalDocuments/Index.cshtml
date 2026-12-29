@@ -1,0 +1,51 @@
+﻿@model PetroDepot.Web.Models.ExternalDocumentViewModel
+
+@{
+    ViewData["Title"] = "External Document Retrieval";
+}
+
+<h1>External Transport Document Retrieval</h1>
+
+<section class="panel">
+
+    <h2>Retrieve transport documentation</h2>
+
+    <p>
+        Enter the URL provided by the external
+        logistics company.
+    </p>
+
+    <form asp-controller="ExternalDocuments"
+          asp-action="Fetch"
+          method="post">
+
+        @Html.AntiForgeryToken()
+
+        <label for="Url">Document URL</label>
+
+        <input id="Url"
+               name="Url"
+               value="@Model.Url"
+               placeholder="https://provider.example/document/123" />
+
+        <button type="submit">
+            Retrieve Document
+        </button>
+
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.Error))
+    {
+        <div class="result failure">
+            @Model.Error
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(Model.Content))
+    {
+        <h3>Retrieved content</h3>
+
+        <pre>@Model.Content</pre>
+    }
+
+</section>

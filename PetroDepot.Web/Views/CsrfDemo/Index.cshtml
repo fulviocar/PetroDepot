@@ -1,0 +1,64 @@
+﻿@{
+    ViewData["Title"] = "CSRF Demonstration";
+}
+
+<h1>PetroDepot - Loading Valve Control</h1>
+
+<section class="panel">
+
+    <h2>Operator authentication</h2>
+
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <p>
+            Authenticated operator:
+            <strong>@User.Identity.Name</strong>
+        </p>
+    }
+    else
+    {
+        <p>You are not authenticated.</p>
+
+        <form asp-controller="CsrfDemo"
+              asp-action="Login"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <button type="submit">
+                Login as Depot Operator
+            </button>
+        </form>
+    }
+
+</section>
+
+<section class="panel">
+
+    <h2>Loading valve control</h2>
+
+    <p>
+        Valve status:
+        <strong>@ViewBag.ValveStatus</strong>
+    </p>
+
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <form asp-controller="CsrfDemo"
+              asp-action="OpenValve"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <input type="hidden"
+                   name="valveId"
+                   value="VALVE-001" />
+
+            <button type="submit">
+                Open Loading Valve
+            </button>
+
+        </form>
+    }
+
+</section>

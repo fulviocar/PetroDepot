@@ -1,0 +1,8 @@
+﻿PETRODEPOT - TRANSPORT DOCUMENT
+
+Document: DDT-2026-001
+Vehicle: AB123CD
+Driver: Mario Rossi
+Product: Diesel
+Quantity: 30000 liters
+Status: Authorized

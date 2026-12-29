@@ -1,0 +1,72 @@
+﻿@model PetroDepot.Web.Models.AccessDocument
+
+@{
+    ViewData["Title"] = "Transport Document Details";
+}
+
+<h1>Transport Document Details</h1>
+
+<section class="panel">
+
+    <h2>@Model.DocumentNumber</h2>
+
+    <p>
+        Vehicle plate:
+        <strong>@Model.Plate</strong>
+    </p>
+
+    <p>
+        Driver:
+        <strong>@Model.DriverName</strong>
+    </p>
+
+    <p>
+        Product:
+        <strong>@Model.Product</strong>
+    </p>
+
+    <p>
+        Document owner:
+        <strong>@Model.Owner</strong>
+    </p>
+
+    <p>
+        Status:
+        <strong>@Model.Status</strong>
+    </p>
+
+    <hr />
+
+    <h3>Document approval</h3>
+
+    <p>
+        This operation should only be available
+        to a Supervisor.
+    </p>
+
+    <!-- Deliberately visible to every authenticated user.
+         Server-side authorization must enforce the restriction. -->
+
+    <form asp-controller="AccessControl"
+          asp-action="Approve"
+          method="post">
+
+        @Html.AntiForgeryToken()
+
+        <input type="hidden"
+               name="id"
+               value="@Model.Id" />
+
+        <button type="submit">
+            Approve Document
+        </button>
+
+    </form>
+
+    <hr />
+
+    <a asp-action="Index">
+        Back to documents
+    </a>
+
+</section>

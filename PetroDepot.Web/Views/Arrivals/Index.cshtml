@@ -1,0 +1,117 @@
+﻿@model ArrivalViewModel
+
+@{
+    ViewData["Title"] = "Vehicle Arrivals";
+}
+
+<h1>Vehicle Arrival Notifications</h1>
+
+<section class="panel">
+    <h2>Register vehicle arrival</h2>
+
+    <form asp-controller="Arrivals"
+          asp-action="Register"
+          method="post">
+
+        @*@Html.AntiForgeryToken()*@
+
+        <label>Vehicle plate</label>
+        <input name="Plate" required />
+
+        <label>Driver name</label>
+        <input name="DriverName" required />
+
+        <label>Arrival message</label>
+        <textarea name="Message" required></textarea>
+
+        <button type="submit">Register arrival</button>
+    </form>
+</section>
+
+<section class="panel">
+    <h2>Arrival notifications</h2>
+
+    @if (Model.Error != null)
+    {
+        <p>@Model.Error</p>
+    }
+
+    @foreach (var arrival in Model.Arrivals)
+    {
+        <article class="arrival">
+            <h3>@arrival.Plate</h3>
+            <p>Driver: @arrival.DriverName</p>
+
+            <!-- VULNERABLE: STORED XSS -->
+            <!--
+            @Html.Raw(arrival.Message)
+            -->
+
+            <!-- SECURE ALTERNATIVE -->
+            @arrival.Message
+        </article>
+    }
+</section>
+
+<section class="panel">
+    <h2>Reflected XSS demonstration</h2>
+
+    <form method="get" action="/Arrivals">
+        <label>Search message</label>
+        <input name="search" />
+
+        <button type="submit">Search</button>
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.SearchMessage))
+    {
+        <h3>Search result:</h3>
+
+        <!-- VULNERABLE: REFLECTED XSS -->
+        <!--
+        @Html.Raw(Model.SearchMessage)
+        -->
+
+        <!-- SECURE ALTERNATIVE -->
+        @Model.SearchMessage
+        
+    }
+</section>
+
+<section class="panel">
+    <h2>DOM-based XSS demonstration</h2>
+
+    <p>Enter a message to preview it in the browser.</p>
+
+    <input id="arrivalPreviewInput"
+           placeholder="Enter a message" />
+
+    <button type="button" id="previewButton">
+        Preview
+    </button>
+
+    <div id="arrivalPreview"></div>
+</section>
+
+<script>
+    // VULNERABLE: DOM-based XSS
+    
+    document.getElementById("previewButton")
+        .addEventListener("click", function () {
+
+            const message = document.getElementById(
+                "arrivalPreviewInput").value;
+
+            /*
+            document.getElementById(
+                "arrivalPreview").innerHTML = message;
+            */
+
+            // SECURE ALTERNATIVE
+            // Use textContent instead of innerHTML.
+            //
+            document.getElementById("arrivalPreview")
+                .textContent = message;
+        });
+ 
+</script>

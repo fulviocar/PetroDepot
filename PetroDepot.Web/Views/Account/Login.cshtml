@@ -1,0 +1,44 @@
+﻿@model PetroDepot.Web.Models.ApiLoginViewModel
+
+@{
+    ViewData["Title"] = "PetroDepot Login";
+}
+
+<h2>PetroDepot Login</h2>
+
+<form asp-controller="Account"
+      asp-action="Login"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <div class="mb-3">
+        <label asp-for="Username" class="form-label">
+            Username
+        </label>
+
+        <input asp-for="Username"
+               class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Password" class="form-label">
+            Password
+        </label>
+
+        <input asp-for="Password"
+               class="form-control"
+               type="password" />
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Error))
+    {
+        <div class="alert alert-danger">
+            @Model.Error
+        </div>
+    }
+
+    <button type="submit" class="btn btn-primary">
+        Login
+    </button>
+</form>

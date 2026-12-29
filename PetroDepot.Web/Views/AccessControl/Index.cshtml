@@ -1,0 +1,52 @@
+﻿@model List<PetroDepot.Web.Models.AccessDocument>
+
+@{
+    ViewData["Title"] = "Transport Documents";
+}
+
+<h1>Transport Document Management</h1>
+
+<section class="panel">
+
+    <p>
+        Logged-in operator:
+        <strong>@User.Identity?.Name</strong>
+    </p>
+
+    <p>
+        Documents assigned to your account.
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Document</th>
+                <th>Vehicle</th>
+                <th>Driver</th>
+                <th>Product</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var document in Model)
+            {
+                <tr>
+                    <td>@document.DocumentNumber</td>
+                    <td>@document.Plate</td>
+                    <td>@document.DriverName</td>
+                    <td>@document.Product</td>
+                    <td>@document.Status</td>
+                    <td>
+                        <a asp-action="Details"
+                           asp-route-id="@document.Id">
+                            Details
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</section>

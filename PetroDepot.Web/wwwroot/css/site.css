@@ -1,0 +1,22 @@
+:root { font-family: Inter, Segoe UI, Arial, sans-serif; color: #17212b; background: #f3f6f8; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.topbar { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(5vw, 24px); background: #142b3b; color: white; }
+.brand { color: white; text-decoration: none; font-size: 1.25rem; font-weight: 700; }
+.environment { color: #c4d2dc; font-size: .9rem; }
+.container { width: min(900px, 90%); margin: 56px auto; }
+.hero { margin-bottom: 32px; }
+.eyebrow { color: #47758e; font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
+.lead { color: #52616d; font-size: 1.1rem; line-height: 1.6; }
+.panel { background: white; border: 1px solid #dce4e9; border-radius: 12px; padding: 26px; margin: 20px 0; box-shadow: 0 4px 18px #17212b0a; }
+h2 { margin-top: 0; }
+button { border: 0; border-radius: 7px; padding: 12px 18px; color: white; background: #176b87; font-weight: 600; cursor: pointer; }
+button:hover { background: #10566d; }
+.result { margin-top: 20px; padding: 14px 16px; border-radius: 8px; }
+.result p { margin-bottom: 0; }
+.success { background: #e8f6ed; color: #175c31; }
+.failure { background: #fff0ed; color: #8a2c1e; }
+.muted-panel { background: #f9fbfc; }
+.note, .footer { color: #687783; font-size: .9rem; }
+.footer { text-align: center; padding: 24px; }

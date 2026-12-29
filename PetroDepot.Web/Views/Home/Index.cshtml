@@ -1,0 +1,313 @@
+@model HomeViewModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero">
+    <p class="eyebrow">PETROLEUM DEPOT OPERATIONS</p>
+    <h1>Welcome to PetroDepot</h1>
+    <p class="lead">A training application for exploring application security in a petroleum depot environment.</p>
+</section>
+
+<section class="panel">
+    <h2>Application status</h2>
+    <p>This is the initial application shell. Business features will be introduced during the training.</p>
+    <form asp-controller="Home" asp-action="CheckApi" method="post">
+        @*@Html.AntiForgeryToken()*@
+        <button type="submit">Check Web API connection</button>
+    </form>
+
+    @if (Model.ApiAvailable.HasValue)
+    {
+        <div class="result @(Model.ApiAvailable.Value ? "success" : "failure")" role="status">
+            <strong>@(Model.ApiAvailable.Value ? "API reachable" : "API unavailable")</strong>
+            <p>@Model.ApiMessage</p>
+        </div>
+    }
+</section>
+
+<section class="panel">
+
+    <h2>Vehicle Transport Document Lookup</h2>
+
+    <p>
+        Search transport records using the vehicle
+        license plate.
+    </p>
+
+    <form asp-controller="Home"
+          asp-action="SearchTrips"
+          method="post">
+
+        @*@Html.AntiForgeryToken()*@
+
+        <label for="PlateSearch">Vehicle plate</label>
+
+        <input id="PlateSearch"
+               name="PlateSearch"
+               value="@Model.PlateSearch"
+               placeholder="e.g. AB123CD" />
+
+        <button type="submit">Search trips</button>
+
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.SearchError))
+    {
+        <p>@Model.SearchError</p>
+    }
+
+    @if (Model.Trips.Count > 0)
+    {
+        <h3>Search results</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Plate</th>
+                    <th>Driver</th>
+                    <th>Document</th>
+                    <th>Product</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var trip in Model.Trips)
+                {
+                    <tr>
+                        <td>@trip.Plate</td>
+                        <td>@trip.DriverName</td>
+                        <td>@trip.DocumentNumber</td>
+                        <td>@trip.Product</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else if (Model.PlateSearch is not null &&
+             Model.SearchError is null)
+    {
+        <p>No transport records found.</p>
+    }
+
+</section>
+
+
+<section class="panel">
+
+    <h2>XSS Security Laboratory</h2>
+
+    <p>
+        Demonstrate Stored, Reflected and DOM-based
+        Cross-Site Scripting vulnerabilities.
+    </p>
+
+    <h3>Vehicle Arrival Notifications</h3>
+
+    <p>
+        Register and display vehicle arrival notifications.
+        The arrival message is vulnerable to Stored XSS.
+    </p>
+
+    <a asp-controller="Arrivals"
+       asp-action="Index">
+        Open Arrival Notifications
+    </a>
+
+    <hr />
+
+    <h3>Stored XSS</h3>
+
+    <p>
+        Register an arrival containing malicious HTML.
+        The payload is stored in the database and executed
+        when the notification board is displayed.
+    </p>
+
+    <a asp-controller="Arrivals"
+       asp-action="Index">
+        Test Stored XSS
+    </a>
+
+    <hr />
+
+    <h3>Reflected XSS</h3>
+
+    <p>
+        Test malicious input passed through an HTTP
+        query parameter and reflected in the response.
+    </p>
+
+    <a asp-controller="Arrivals"
+       asp-action="Index"
+       asp-route-search="&lt;img src=x onerror=alert('Reflected XSS')&gt;">
+        Test Reflected XSS
+    </a>
+
+    <hr />
+
+    <h3>DOM-based XSS</h3>
+
+    <p>
+        Test browser-side JavaScript that inserts
+        untrusted content into the DOM using innerHTML.
+    </p>
+
+    <a asp-controller="Arrivals"
+       asp-action="Index">
+        Test DOM-based XSS
+    </a>
+
+</section>
+
+
+<section class="panel">
+
+    <h2>CSRF Security Laboratory</h2>
+
+    <p>
+        Demonstrate Cross-Site Request Forgery using
+        the simulated loading valve operation.
+    </p>
+
+    <a asp-controller="CsrfDemo"
+       asp-action="Index">
+        Open CSRF Demonstration
+    </a>
+
+</section>
+
+
+<section class="panel">
+
+    <h2>Broken Access Control Laboratory</h2>
+
+    <p>
+        Demonstrate IDOR vulnerabilities and
+        privilege escalation in transport
+        document management.
+    </p>
+
+    <a asp-controller="AccessControl"
+       asp-action="Index">
+        Open Transport Document Management
+    </a>
+
+</section>
+
+
+<section class="panel">
+
+    <h2>Path Traversal Security Laboratory</h2>
+
+    <p>
+        Demonstrate unauthorized filesystem access
+        through the transport document repository.
+    </p>
+
+    <a asp-controller="Documents"
+       asp-action="Index">
+        Open Transport Document Repository
+    </a>
+
+</section>
+
+<section class="panel">
+
+    <h2>Command Injection Security Laboratory</h2>
+
+    <p>
+        Demonstrate unsafe operating system command
+        construction when performing field device diagnostics.
+    </p>
+
+    <a asp-controller="DeviceDiagnostics"
+       asp-action="Index">
+        Open Field Device Diagnostics
+    </a>
+
+</section>
+
+<section class="panel">
+
+    <h2>SSRF Security Laboratory</h2>
+
+    <p>
+        Demonstrate Server-Side Request Forgery
+        through external transport document retrieval.
+    </p>
+
+    <a asp-controller="ExternalDocuments"
+       asp-action="Index">
+        Open External Document Retrieval
+    </a>
+
+</section>
+
+<section class="panel">
+
+    <h2>Insecure Deserialization</h2>
+
+    <p>
+        Demonstrate Insecure Deserialization of documents.
+    </p>
+
+    <a asp-controller="Deserialization"
+       asp-action="Index">
+        Insecure Deserialization Demo
+    </a>
+
+</section>
+
+<section class="panel">
+
+    <h2>Security Misconfiguration</h2>
+
+    <p>
+        Demonstrate Security Misconfigurations.
+    </p>
+
+    <a asp-controller="SecurityMisconfiguration"
+       asp-action="Index">
+        Security Misconfiguration Demo
+    </a>
+
+</section>
+
+<section class="panel">
+
+    <h2>Sensitive Data Exposure</h2>
+
+    <p>
+        Sensitive Data Exposure scenarios.
+    </p>
+
+    <a asp-controller="SensitiveData"
+       asp-action="Index">
+        Sensitive Data Exposure Demo
+    </a>
+
+</section>
+
+<section class="panel">
+
+    <h2>Cryptographic Management</h2>
+
+    <p>
+        Cryptographic Management scenarios.
+    </p>
+
+    <a asp-controller="Cryptography"
+       asp-action="Index">
+        Cryptographic Failures Demo
+    </a>
+
+</section>
+
+<section class="panel muted-panel">
+    <h2>Future business areas</h2>
+    <p>Vehicle access · Arrival notifications · License plate recognition · Transport documents · Excise duties · Valve control · Field instrumentation</p>
+    <p class="note">These areas are placeholders only; no operational or field-device integration is implemented.</p>
+</section>
+
+

@@ -1,0 +1,55 @@
+﻿@model PetroDepot.Web.Models.AuthorizationLabViewModel
+
+@{
+    ViewData["Title"] = "Authorization Lab";
+}
+
+<h2>Authorization Lab</h2>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h5>Authenticated Web user</h5>
+
+        <p>
+            <strong>Username:</strong> @Model.Username
+        </p>
+
+        <p>
+            <strong>Role:</strong> @Model.Role
+        </p>
+    </div>
+</div>
+
+<h4>API Authorization Tests</h4>
+
+@foreach (var result in Model.Results)
+{
+    var statusClass = result.StatusCode switch
+    {
+        200 => "success",
+        401 => "warning",
+        403 => "danger",
+        _ => "secondary"
+    };
+
+    <div class="card mb-3">
+        <div class="card-header">
+            <strong>@result.TestName</strong>
+
+            <span class="badge bg-@statusClass float-end">
+                @result.StatusCode @result.StatusDescription
+            </span>
+        </div>
+
+        <div class="card-body">
+            <p>
+                <strong>Endpoint:</strong>
+                <code>@result.Endpoint</code>
+            </p>
+
+            <strong>API response:</strong>
+
+            <pre class="bg-light p-3 mt-2">@result.Response</pre>
+        </div>
+    </div>
+}

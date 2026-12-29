@@ -1,0 +1,5 @@
+﻿PETRODEPOT INTERNAL CONFIGURATION
+
+Database: PetroDepot
+Environment: Development
+Training secret: INTERNAL-DEMO-12345

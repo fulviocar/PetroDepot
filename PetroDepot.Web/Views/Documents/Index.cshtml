@@ -1,0 +1,43 @@
+﻿@model List<string>
+
+@{
+    ViewData["Title"] = "Transport Documents";
+}
+
+<h1>Transport Document Repository</h1>
+
+<section class="panel">
+
+    <h2>Available transport documents</h2>
+
+    <p>
+        Select a document to download its transport
+        documentation.
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Document</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var document in Model)
+            {
+                <tr>
+                    <td>@document</td>
+                    <td>
+                        <a asp-controller="Documents"
+                           asp-action="Download"
+                           asp-route-fileName="@document">
+                            Download
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</section>

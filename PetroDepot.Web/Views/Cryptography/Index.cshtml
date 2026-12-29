@@ -1,0 +1,49 @@
+﻿@model PetroDepot.Web.Models.PasswordDemoViewModel
+
+<h2>Cryptographic Failures</h2>
+
+<h3>Password verification</h3>
+
+<form asp-action="CheckPassword" method="post">
+    @Html.AntiForgeryToken()
+
+    <div class="mb-3">
+        <label asp-for="Username"></label>
+        <input asp-for="Username" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Password"></label>
+        <input asp-for="Password"
+               type="password"
+               class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Check password
+    </button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Result))
+{
+    <div class="alert alert-info mt-3">
+        @Model.Result
+    </div>
+}
+
+<hr />
+
+<h3>Other demonstrations</h3>
+
+<ul>
+    <li>
+        <a asp-action="ExposeStoredPassword">
+            Inspect stored password representation
+        </a>
+    </li>
+    <li>
+        <a asp-action="EncryptionDemo">
+            Demonstrate data protection
+        </a>
+    </li>
+</ul>

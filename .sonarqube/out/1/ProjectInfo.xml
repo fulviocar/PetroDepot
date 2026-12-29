@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <ProjectName>PetroDepot.Web</ProjectName>
+  <ProjectLanguage>C#</ProjectLanguage>
+  <ProjectType>Product</ProjectType>
+  <ProjectGuid>1a5c9b42-7d10-4c8a-9d8b-0a2e3f4b5c61</ProjectGuid>
+  <FullPath>C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\PetroDepot.Web\PetroDepot.Web.csproj</FullPath>
+  <IsExcluded>false</IsExcluded>
+  <AnalysisResultFiles>
+    <AnalysisResultFile Id="FilesToAnalyze" Location="C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\.sonarqube\conf\1\FilesToAnalyze.txt" />
+  </AnalysisResultFiles>
+  <AnalysisSettings>
+    <Property Name="sonar.cs.roslyn.reportFilePaths">C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\.sonarqube\out\1\Issues.json</Property>
+    <Property Name="sonar.cs.analyzer.projectOutPaths">C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\.sonarqube\out\1</Property>
+    <Property Name="sonar.cs.scanner.telemetry">C:\Users\fulvi\Desktop\2027\CyberSecurityUmana\dev\PetroDepot\PetroDepot\.sonarqube\out\1\Telemetry.json</Property>
+  </AnalysisSettings>
+  <Configuration>Debug</Configuration>
+  <Platform>AnyCPU</Platform>
+  <TargetFramework>net10.0</TargetFramework>
+</ProjectInfo>

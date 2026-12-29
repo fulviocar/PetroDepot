@@ -1,0 +1,132 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "12.2"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1798542535000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "PetroDepot"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.vs\\PetroDepot\\config\\applicationhost.config,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.vs\\PetroDepot\\v18\\DocumentLayout.backup.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.vs\\PetroDepot\\v18\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72,1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.projectKey",
+      "value": "PetroDepot:2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.projectName",
+      "value": "PetroDepot.Api"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.projectBaseDir",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.working.directory",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.sources",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Models\\DemoUser.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Models\\LoginRequest.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Program.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Security\\DemoAuthenticationHandler.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Security\\DemoUserStore.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Security\\JwtTokenService.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\PetroDepot.Api.GlobalUsings.g.cs,\"C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\PetroDepot.Api.AssemblyInfo.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\appsettings.Development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\appsettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\petrodepot.db,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\Properties\\launchSettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\PetroDepot.Api.csproj.nuget.dgspec.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\project.assets.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Debug\\net10.0\\PetroDepot.Api.deps.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Debug\\net10.0\\PetroDepot.Api.runtimeconfig.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Debug\\net10.0\\PetroDepot.Api.staticwebassets.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Release\\net10.0\\appsettings.Development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Release\\net10.0\\appsettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Release\\net10.0\\PetroDepot.Api.deps.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Release\\net10.0\\PetroDepot.Api.runtimeconfig.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\bin\\Release\\net10.0\\PetroDepot.Api.staticwebassets.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Release\\net10.0\\ApiEndpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Release\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Release\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Release\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Release\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Api\\obj\\Release\\net10.0\\staticwebassets.build.json"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "2B6D0C53-8E21-4D9B-AE9C-1B3F4A5C6D72.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.projectKey",
+      "value": "PetroDepot:1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.projectName",
+      "value": "PetroDepot.Web"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.projectBaseDir",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.working.directory",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.sources",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\appsettings.Development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\appsettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\PetroDepot.Web.csproj.nuget.dgspec.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\project.assets.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Properties\\launchSettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\_ViewImports.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\_ViewStart.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\AccessControl\\Details.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\AccessControl\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Account\\Login.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Arrivals\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\AuthorizationLab\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Cryptography\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\CsrfDemo\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Deserialization\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\DeviceDiagnostics\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Documents\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\ExternalDocuments\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Home\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\SecurityMisconfiguration\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\SensitiveData\\Index.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Shared\\Error.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Views\\Shared\\_Layout.cshtml,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\wwwroot\\css\\site.css,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Debug\\net10.0\\PetroDepot.Web.deps.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Debug\\net10.0\\PetroDepot.Web.runtimeconfig.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Debug\\net10.0\\PetroDepot.Web.staticwebassets.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Debug\\net10.0\\PetroDepot.Web.staticwebassets.runtime.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Release\\net10.0\\appsettings.Development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Release\\net10.0\\appsettings.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Release\\net10.0\\PetroDepot.Web.deps.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Release\\net10.0\\PetroDepot.Web.runtimeconfig.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Release\\net10.0\\PetroDepot.Web.staticwebassets.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\bin\\Release\\net10.0\\PetroDepot.Web.staticwebassets.runtime.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\rbcswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\rjimswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\staticwebassets.development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\ApiEndpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\rbcswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\rjimswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\staticwebassets.build.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Release\\net10.0\\staticwebassets.development.json,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\AccessControlController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\AccountController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\ArrivalsController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\AuthorizationController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\CryptographyController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\CsrfDemoController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\DeserializationController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\DeviceDiagnosticsController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\DocumentsController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\ExternalDocumentsController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\HomeController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\InternalTestController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\SecurityMisconfigurationController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Controllers\\SensitiveDataController.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\AccessControlViewModels.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\ApiLoginViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\ArrivalViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\AuthorizationLabViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\DeserializationViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\DeviceDiagnosticViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\DriverArrivalViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\ErrorViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\ExternalDocumentViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\HomeViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\PasswordDemoViewModel.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Models\\TransportDocumentImport.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Program.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Services\\LogisticsProviderService.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Services\\PasswordDemoService.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Services\\SensitiveDataProtectionService.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Services\\SessionBearerTokenHandler.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\PetroDepot.Web.GlobalUsings.g.cs,\"C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\PetroDepot.Web.AssemblyInfo.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\obj\\Debug\\net10.0\\PetroDepot.Web.RazorAssemblyInfo.cs,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Documents\\DDT-2026-001.txt,C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\PetroDepot.Web\\Internal\\internal-config.txt"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "1A5C9B42-7D10-4C8A-9D8B-0A2E3F4B5C61.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\fulvi\\Desktop\\2027\\CyberSecurityUmana\\dev\\PetroDepot\\PetroDepot\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    }
+  ]
+}
