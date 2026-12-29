@@ -1,0 +1,66 @@
+
+name: PetroDepot - CI Security Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: petrodepot-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Build, Security Audit and Test
+
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Checkout repository
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      # 2. Install .NET 10
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      # 3. Display SDK information
+      - name: Display .NET information
+        run: dotnet --info
+
+      # 4. Restore dependencies
+      - name: Restore dependencies
+        run: dotnet restore PetroDepot.sln
+
+      # 5. NuGet vulnerability audit
+      - name: Audit NuGet dependencies
+        run: |
+          dotnet list package --vulnerable --include-transitive
+
+      # 6. Build solution
+      - name: Build solution
+        run: |
+          dotnet build PetroDepot.sln \
+            --configuration Release \
+            --no-restore
+
+      # 7. Run automated tests
+      - name: Run tests
+        run: |
+          dotnet test PetroDepot.sln \
+            --configuration Release \
+            --no-build \
+            --no-restore \
+            --logger "trx;LogFileName=petrodepot-tests.trx"
